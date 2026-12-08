@@ -4,6 +4,14 @@ Notable changes to scootr's laboratory, newest first. The site was rebuilt from
 scratch on 2026-05-20; the 2020–2023 history in `git log` is the earlier site.
 Dates are commit dates.
 
+## 2026-12-08
+
+### Changed
+- **About and resume:** removed three percentages I could not verify (an 80% ETL runtime
+  cut and a 25% lead-conversion gain at Magna, and a 70% reporting cut in freelance work).
+  The downloadable resume PDF is updated to match, with a summary line that now reads
+  analyst, operations and automation.
+
 ## 2026-11-15
 
 ### Added
