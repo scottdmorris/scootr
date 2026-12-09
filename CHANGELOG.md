@@ -4,6 +4,14 @@ Notable changes to scootr's laboratory, newest first. The site was rebuilt from
 scratch on 2026-05-20; the 2020–2023 history in `git log` is the earlier site.
 Dates are commit dates.
 
+## 2026-12-09
+
+### Changed
+- **Resume PDF:** the downloadable resume on the About page is replaced with the current
+  version. It leads with the data and engineering work (BI platform, revenue audit, CRM,
+  Claude Code workflow), adds the CUNY, Magna and freelance details, and lists three
+  projects.
+
 ## 2026-12-08
 
 ### Changed
